@@ -1,0 +1,9 @@
+data/settings.json
+data/chroma_db/
+data/uploaded_docs/
+__pycache__/
+*.pyc
+.env
+*.env
+.venv/
+venv/
